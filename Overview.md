@@ -29,6 +29,5 @@ Drone model: https://sketchfab.com/3d-models/dji-tello-36365bad0ebd46428e6241676
 
 I plan for this project to be an ongoing project that I can use to learn new controls skills. Currently, the next steps are:
 
-- Create an occupancy grid based on the 3D map model for path planning
 - Add sensors and control based on sensor fusion rather than raw pose extraction
 - Implement different control algorithms such as LQG and experiment with MPC
