@@ -31,3 +31,4 @@ I plan for this project to be an ongoing project that I can use to learn new con
 
 - Add sensors and control based on sensor fusion rather than raw pose extraction
 - Implement different control algorithms such as LQG and experiment with MPC
+- Experiment with SLAM
