@@ -24,3 +24,7 @@ With a balanced tree, this search has an average time complexity of O(log(n)) wh
 # Metrics
 
 one day I will add metrics...
+
+# Controlling with Path Planning
+
+The control structure is able to remain the same. Now, rather than publishing a clicked point, I publish the closest path point. I assume that once the quadcopter gets within a desired distance of the path point, the next path point can be published. In essence, the quadcopter only knows about each path point at a given time and treats each point as the "goal" which is why it has an oscillatory behavior where it slows down when getting to a point then speeds up when the next point is published.
