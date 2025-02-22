@@ -19,13 +19,11 @@ Example prompts include:
 
 "Please help me debug this 12 page traceback that links to a single coding error where I probably just declared the variable type wrong" and "Should I call the delete operator 27 times on this object I created in the heap just in case it didn't work the first 26 times"
 
-# Physics Simulation
+# 3D model sources
 
-The physics simulation is centered around the first principles dynamics of a quadcopter. One paper that significantly aided in understanding how quadcopters function and how we can model the dynamics is linked here:
+City model: https://www.cgtrader.com/free-3d-models/architectural/architectural-street/low-poly-city-75add2ee-e9fa-4559-84ed-b66e42ba0ad6
 
-https://www.roboticsbook.org/S70_drone_intro.html
-
-More information on how the physics were implemented can be found in the sim folder.
+Drone model: https://sketchfab.com/3d-models/dji-tello-36365bad0ebd46428e6241676725dcec
 
 # Next Steps
 
