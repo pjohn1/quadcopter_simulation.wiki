@@ -8,6 +8,12 @@ The main dependencies are ROS2-Humble and Eigen. This is ideally built in Ubuntu
 
 [Eigen Installation](http://eigen.tuxfamily.org/index.php?title=Main_Page#Download)
 
+Additionally, install Gazebo:
+
+```
+sudo apt install ros-humble-gazebo-ros-pkgs
+```
+
 Depending on your system, you should be able to clone this repository and run:
 
 ```
