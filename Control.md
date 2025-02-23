@@ -16,7 +16,7 @@ The low-level controller is really just a node that houses three separate contro
 
 ## Z control
 
-Vertical control is the most simple. Using the roll and pitch angles, the required vertical force is:
+The beautiful thing about vertical control is that acceleration directly combats gravity meaning that a constant velocity can be achieved without having to throttle motors. In horizontal movement with negligible drag, the quadcopter controls velocity through pitch which leads to a nonlinear relationship that can be difficult to control. So, to keep things simple, I control vertical movement by using required vertical force:
 
  $F^N = (R_B^N)^{-1}(\frac{mv}{\Delta t} + mg)$
 
